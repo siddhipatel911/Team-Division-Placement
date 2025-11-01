@@ -31,3 +31,34 @@ You enter the number of teams, each team’s name, last division, and their seas
 4. Run the program:
    ```bash
    python main.py
+  
+  ---
+
+## Example Output:
+```text
+Team division placement for the new season
+How many teams to be placed:
+2
+Enter team name of team 1 :
+Eagles
+Enter previous division (1-7):
+3
+How many games did you play this season?
+6
+How many games did you win this season?
+5
+How many games did you lose this season?
+1
+How many games did you tie this season?
+0
+Assigning points based on wins, losses and ties
+Eagles moved up to division 2 for the new season
+```
+
+  ---
+  
+## What I Learned:
+- Implementing **input validation loops** in Python  
+- Designing a **rule-based logic system** for decisions  
+- Using **loops and conditional statements** to simulate league mechanics  
+- Organizing user-interactive console applications
